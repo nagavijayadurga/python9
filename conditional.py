@@ -1,4 +1,4 @@
-## Create a Python program that asks the user for their age and then uses conditional statements to determine and print whether the user is eligible to vote (assuming the voting age is 18 years old).
+
 
 age = int(input("Enter your age: "))
 
@@ -8,9 +8,7 @@ else:
     print("You are not eligible to vote.")
 
 
-####Write a Python function that takes a grade (as a percentage) as input and uses conditional statements to return the corresponding letter grade (A for 90-100%, B for 80-89%, C for 70-79%, D for 60-69%, and F for below 60%).
 score = float(input("Enter your percentage: "))
-
 if score >= 90:
     grade = "A"
 elif score >= 80:
@@ -24,7 +22,7 @@ else:
 
 print("Your grade is:", grade)
 
-#####Develop a simple calculator program in Python that uses conditional statements to perform different mathematical operations (addition, subtraction, multiplication, division) based on the user's choice.
+
 
 num1 = int(input("Enter first number: "))
 num2 = int(input("Enter second number: "))
@@ -48,8 +46,6 @@ elif operation == "/":
 
 else:
     print("Invalid operation")
-
-####Implement a Python program that generates a random number between 1 and 100 and uses conditional statements to guess whether the number is odd or even, providing feedback to the user.
 
 
 import random
